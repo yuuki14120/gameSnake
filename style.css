@@ -1,0 +1,25 @@
+body {
+    color: white;
+    background-color: rgb(45, 41, 41);
+    height: 95vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#container {
+    height: 400px;
+    width: 400px;
+    background-color: black;
+    border: 1px solid white;
+    position: relative;
+    overflow: hidden;
+}
+
+.box {
+    background-color: green;
+    width: 10px;
+    height: 10px;
+    border: 1px solid white;
+    position: absolute;
+}
